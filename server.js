@@ -49,7 +49,7 @@ const MAX_LOGS = 200;
 
 function getToken() {
   const token = (process.env.TELEGRAM_BOT_TOKEN || '').trim();
-  if (!token || token === 'REPLACE_WITH_YOUR_BOT_TOKEN') return '';
+  if (!token || token === '9241249510:AAFt-jGBcGLaEx5rb3rWbkkQcB-EwKJXUbQ') return '';
   return token;
 }
 
